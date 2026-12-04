@@ -1,0 +1,3 @@
+../Core/Src/traffic_light.c:6:13:write_road_pins	24	static
+../Core/Src/traffic_light.c:29:6:traffic_set	16	static
+../Core/Src/traffic_light.c:43:6:traffic_set_both	16	static

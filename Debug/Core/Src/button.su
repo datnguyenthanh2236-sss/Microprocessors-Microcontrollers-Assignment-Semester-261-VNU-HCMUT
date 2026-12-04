@@ -1,0 +1,4 @@
+../Core/Src/button.c:20:6:button_read_task	16	static
+../Core/Src/button.c:48:9:isButtonPressed	16	static
+../Core/Src/button.c:57:9:isButtonLongPressed	16	static
+../Core/Src/button.c:66:6:clearAllButtonFlags	16	static

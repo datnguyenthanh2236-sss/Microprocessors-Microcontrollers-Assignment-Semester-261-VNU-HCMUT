@@ -1,0 +1,7 @@
+../Core/Src/dht20.c:12:13:dht20_reset_reg	32	static
+../Core/Src/dht20.c:27:6:dht20_init	24	static
+../Core/Src/dht20.c:45:13:dht20_read_oneshot	32	static
+../Core/Src/dht20.c:64:6:dht20_trigger_task	24	static
+../Core/Src/dht20.c:74:10:dht20_get_temp_x10	4	static
+../Core/Src/dht20.c:75:10:dht20_get_hum_x10	4	static
+../Core/Src/dht20.c:76:10:dht20_is_valid	4	static
